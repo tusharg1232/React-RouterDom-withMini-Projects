@@ -1,0 +1,54 @@
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+input,
+textarea {
+  width: 100%;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(148, 163, 184, 0.8);
+}
+
+@supports (scrollbar-width: thin) {
+  textarea {
+    scrollbar-width: thin;
+  }
+}
+
+textarea::-webkit-scrollbar {
+  width: 10px;
+}
+
+textarea::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.35);
+  border-radius: 999px;
+}
+
+textarea::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #f8e7c7,
+    #d6b98c
+  );
+
+  border-radius: 999px;
+}
+
+input,
+textarea {
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 0 0 1px rgba(214, 185, 140, 0.4),
+    0 20px 40px rgba(0, 0, 0, 0.15);
+}

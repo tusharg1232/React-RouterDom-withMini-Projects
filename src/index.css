@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(214, 185, 140, 0.15),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #0f172a 0%,
+      #111827 50%,
+      #1e293b 100%
+    );
+
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* HEADER */
+
+.heading {
+  text-align: center;
+
+  font-size: clamp(2rem, 4vw, 3.5rem);
+
+  font-weight: 900;
+
+  color: white;
+
+  padding-top: 25px;
+
+  margin-bottom: 25px;
+
+  letter-spacing: -1px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 14px;
+
+  margin-bottom: 30px;
+
+  padding-inline: 20px;
+}
+
+/* NAV LINKS */
+
+.navlink {
+  text-decoration: none;
+
+  color: #e5e7eb;
+
+  font-weight: 700;
+
+  padding: 12px 22px;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+.navlink:hover {
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #f8e7c7,
+    #d6b98c
+  );
+
+  color: #111827;
+
+  box-shadow:
+    0 10px 30px rgba(214, 185, 140, 0.3);
+}
+
+/* HOME ABOUT CONTACT */
+
+.page {
+  max-width: 1000px;
+
+  margin: auto;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 50px;
+
+  text-align: center;
+}
+
+.page h2 {
+  font-size: 2.5rem;
+
+  margin-bottom: 20px;
+
+  color: #f8fafc;
+}
+
+.page p {
+  color: #cbd5e1;
+
+  line-height: 1.8;
+
+  font-size: 1.05rem;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d6b98c;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c7a978;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navlink {
+    width: 100%;
+    max-width: 320px;
+
+    text-align: center;
+  }
+
+  .page {
+    margin: 10px;
+
+    padding: 30px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
